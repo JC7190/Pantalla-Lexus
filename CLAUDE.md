@@ -28,3 +28,12 @@ Pantalla de inicio a medida para la radio Android de mi coche (Lexus CT200h). Pr
 
 ## Cómo se publica
 GitHub Pages desde `main`, carpeta raíz: lo que se sube ahí llega al iPhone. Antes del commit, `node pruebas/version.js`, que cambia la versión de `sw.js`; sin eso el móvil se queda con la copia antigua. Si la app usa un archivo nuevo, añádelo a la lista `APP` de `sw.js`.
+
+## Dónde se trabaja
+GitHub es la única casa del proyecto, siempre en la rama `main`; lo que haya en los ordenadores son copias. Javi cambia entre móvil, torre y Mac, y se pierde si algo queda sin subir o en otra rama. La excepción es `privado/`, que solo está en la torre.
+
+- Al empezar: trae lo último de `main`. Si la copia tiene cambios sin subir, enséñaselos antes de tocar nada.
+- Al terminar, con las pruebas pasadas: únelo a `main`, súbelo y comprueba que está en GitHub. Javi da permiso explícito y permanente para subir a `main` desde cualquier sesión, también en la nube, aunque la sesión venga con su propia rama `claude/…`. No hace falta pedírselo cada vez.
+- Excepción: subir a `main` publica la app. Si cambia el aspecto, súbelo antes a otra rama, enséñale capturas y espera su visto bueno.
+- `.githooks/pre-push` pasa las pruebas al subir a `main` y para la subida si fallan. No lo saltes con `--no-verify`.
+- Si queda a medias o espera su visto bueno: súbelo a una rama y dile cuál es y qué falta.
