@@ -1,0 +1,10 @@
+privado/
+*.jks
+*.keystore
+keystore.properties
+local.properties
+build/
+.gradle/
+*.apk
+node_modules/
+.DS_Store

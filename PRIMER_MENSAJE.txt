@@ -1,0 +1,7 @@
+Lee CLAUDE.md y ENCARGO.md, y mira los cuatro PNG de diseno/ y LEXUS_ORIGINAL.md. Es la pantalla de inicio para la radio Android de mi coche.
+
+Haz solo la fase 1: el simulador para controlar la pantalla desde mi iPhone y ver cómo sería todo. No toques la radio ni crees la app todavía. Empieza por las cuatro pantallas nuevas; la pantalla original del Lexus va después, cuando las haya visto.
+
+Antes de escribir código, dime en pocas líneas cómo lo vas a montar y qué necesitas de mí (repositorio y publicación en GitHub Pages), y espera a que te diga "ya".
+
+Cuando termines, enséñame las capturas al lado del diseño, dime qué has probado y dame el enlace para abrirlo en el iPhone.
